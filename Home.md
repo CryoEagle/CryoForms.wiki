@@ -1,1 +1,1 @@
-<CryoInput />
+## `<CryoInput />`
