@@ -1,4 +1,4 @@
-# CryoInput 
+# CryoSwitch
 
 ```jsx
 import { CryoSwich } from 'cryoforms';
